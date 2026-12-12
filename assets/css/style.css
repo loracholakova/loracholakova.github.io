@@ -327,6 +327,7 @@ li + li { margin-block-start: .35rem; }
 .platform-category { grid-column: span 2; border-radius: var(--radius); padding: clamp(.95rem, 2vw, 1.35rem); min-width: 0; }
 .platform-category:nth-child(-n + 2) { grid-column: span 3; }
 .platform-category h3 { margin-block-end: .85rem; font-size: clamp(1.05rem, .95rem + .3vw, 1.25rem); }
+.platform-category.platform-category-ai { grid-column: 1 / -1; }
 
 .platform-grid {
   display: grid;
@@ -363,11 +364,24 @@ li + li { margin-block-start: .35rem; }
   object-fit: contain;
 }
 
-.platform-tile-text {
-  grid-template-rows: 1fr;
+.home-ai-workflows.split {
   align-items: center;
-  min-block-size: 5.5rem;
+  gap: var(--gap);
+  margin-block-start: var(--gap);
 }
+
+.home-ai-workflows h3 { margin-block-end: .4rem; }
+.home-ai-workflows p, .platform-category-ai > p { color: var(--muted); }
+.ai-platform-grid { margin-block: 1rem 1.25rem; }
+
+.ai-competencies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: .9rem var(--gap);
+}
+
+.editorial-list.ai-competencies > div { padding-block: 0 .8rem; }
+.ai-competencies > div:last-child { grid-column: 1 / -1; padding-block-end: 0; border: 0; }
 
 .project-grid, .project-list { display: grid; gap: var(--gap); }
 .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
