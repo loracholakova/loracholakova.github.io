@@ -482,6 +482,11 @@ li + li { margin-block-start: .35rem; }
 .credential-list li + li { margin: 0; }
 
 .case-intro h1 { margin-block-start: .45rem; }
+.case-breadcrumb ol { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .65rem; padding: 0; list-style: none; font-size: .88rem; }
+.case-breadcrumb li { margin: 0; }
+.case-breadcrumb li + li { border-inline-start: 1px solid var(--input-line); padding-inline-start: .65rem; }
+.case-breadcrumb a { display: inline-flex; min-block-size: 1.5rem; align-items: center; font-weight: 800; }
+.case-breadcrumb [aria-current="page"] { color: var(--muted); }
 .case { display: grid; gap: clamp(1.2rem, 3vw, 2rem); }
 
 .case-summary, .case-evidence {
@@ -511,6 +516,7 @@ li + li { margin-block-start: .35rem; }
 .case-details dd, .contact-options dd { margin-block-start: .13rem; }
 .case-tools { padding: 1rem 1.15rem; border-radius: var(--radius); background: var(--sage); }
 .case-tools .tools { margin-block-start: .58rem; }
+.case-tools > p { margin-block-start: .75rem; }
 
 .process { padding: clamp(1rem, 2.3vw, 1.5rem); border-radius: var(--radius); background: var(--lavender); }
 .process figcaption { font-size: 1rem; font-weight: 800; margin-block-end: .75rem; }
