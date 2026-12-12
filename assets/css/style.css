@@ -300,8 +300,10 @@ li + li { margin-block-start: .35rem; }
 
 .platform-grid-home { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 .platform-tile {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-rows: 2.5rem auto;
+  align-content: start;
+  justify-items: center;
   gap: .55rem;
   min-block-size: 3.5rem;
   min-inline-size: 0;
@@ -313,32 +315,23 @@ li + li { margin-block-start: .35rem; }
   font-size: .84rem;
   font-weight: 750;
   line-height: 1.36;
-}
-
-.platform-tile img { flex: 0 0 1.5rem; width: 1.5rem; height: 1.5rem; object-fit: contain; }
-
-#platforms .platform-tile {
-  display: grid;
-  grid-template-rows: 2.5rem auto;
-  align-content: start;
-  justify-items: center;
   text-align: center;
 }
 
-#platforms .platform-tile img,
-#platforms .platform-mark { align-self: center; }
+.platform-tile img { width: 1.5rem; height: 1.5rem; object-fit: contain; }
 
-#platforms .platform-tile .platform-wordmark {
+.platform-tile img,
+.platform-mark { align-self: center; }
+
+.platform-tile .platform-wordmark {
   width: min(100%, 7.5rem);
   height: 2.5rem;
 }
 
-#platforms .platform-mark { width: 1.5rem; }
-
 .platform-mark {
   display: grid;
-  flex: 0 0 1.5rem;
   place-items: center;
+  width: 1.5rem;
   min-block-size: 1.5rem;
   border-radius: .2rem;
   background: var(--sage);
