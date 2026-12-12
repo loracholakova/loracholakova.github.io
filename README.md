@@ -8,6 +8,8 @@ From the repository root, run `python3 -m http.server 4173` and open <http://loc
 
 The [Portfolio overview](portfolio.html) links to [GIROTTI](girotti.html) and [AEROSUS](aerosus.html). The previous Portfolio fragment URLs still lead to the corresponding overview cards. Each case study has its own canonical URL, title, description, and Open Graph metadata. [The sitemap](sitemap.xml) lists all nine canonical URLs.
 
+The recommended production URL is `https://loracholakova.github.io/`. GitHub Pages serves the root `404.html` for paths that do not exist. Its links and assets resolve from the root, including on nested error URLs. Use local HTTP preview for the site, and review the [production readiness and launch checklist](SEO_GEO_PRODUCTION_READINESS.md) before approving release.
+
 ## Design and content
 
 Soft Creative Studio pairs Manrope with DM Serif Display and uses blush, lavender, and sage to distinguish sections. Home introduces the work through the interactive network hero and two featured case studies. About pairs the professional narrative with the approved portrait. Experience holds the verified timeline and credentials, and Expertise & Skills presents capabilities before its platform library. The existing `resume.html` and `services.html` URLs serve Experience and Expertise & Skills.
