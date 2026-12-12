@@ -12,7 +12,7 @@ The [Portfolio overview](portfolio.html) links to [GIROTTI](girotti.html) and [A
 
 Soft Creative Studio pairs Manrope with DM Serif Display and uses blush, lavender, and sage to distinguish sections. Home introduces the work and the approved portrait, About explains the professional approach, Experience holds the verified timeline and credentials, and Expertise & Skills groups capabilities and platforms. The existing `resume.html` and `services.html` URLs serve Experience and Expertise & Skills.
 
-Platform tiles use the website owner’s confirmed inventory and previously documented tools. Platform marks include optimized copies of the owner-supplied PNGs and rasterized assets from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/32e030086fdc605196391aab28519b14dc4295b4) and [Devicon](assets/images/platforms/LICENSE-Devicon.txt). Project marks and the workspace photograph were optimized from existing repository assets.
+Platform tiles use the website owner’s confirmed inventory and previously documented tools. Platform marks use the owner-supplied PNGs and SVG alongside rasterized assets from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/32e030086fdc605196391aab28519b14dc4295b4) and [Devicon](assets/images/platforms/LICENSE-Devicon.txt). The tile labels are HTML text. Project marks and the workspace photograph were optimized from existing repository assets.
 
 ## University project checklist
 

@@ -356,26 +356,17 @@ li + li { margin-block-start: .35rem; }
   text-align: center;
 }
 
-.platform-tile img { width: 1.5rem; height: 1.5rem; object-fit: contain; }
-
-.platform-tile img,
-.platform-mark { align-self: center; }
-
-.platform-tile .platform-wordmark {
-  width: min(100%, 7.5rem);
-  height: 2.5rem;
+.platform-tile img {
+  width: 2rem;
+  height: 2rem;
+  align-self: center;
+  object-fit: contain;
 }
 
-.platform-mark {
-  display: grid;
-  place-items: center;
-  width: 1.5rem;
-  min-block-size: 1.5rem;
-  border-radius: .2rem;
-  background: var(--sage);
-  font-size: .59rem;
-  font-weight: 800;
-  line-height: 1;
+.platform-tile-text {
+  grid-template-rows: 1fr;
+  align-items: center;
+  min-block-size: 5.5rem;
 }
 
 .project-grid, .project-list { display: grid; gap: var(--gap); }
