@@ -10,7 +10,7 @@ The [Portfolio overview](portfolio.html) links to [GIROTTI](girotti.html) and [A
 
 ## Design and content
 
-Soft Creative Studio pairs Manrope with DM Serif Display and uses blush, lavender, and sage to distinguish sections. Home introduces the work and the approved portrait, About explains the professional approach, Experience holds the verified timeline and credentials, and Expertise & Skills groups capabilities and platforms. The existing `resume.html` and `services.html` URLs serve Experience and Expertise & Skills.
+Soft Creative Studio pairs Manrope with DM Serif Display and uses blush, lavender, and sage to distinguish sections. Home introduces the work through the interactive network hero and two featured case studies. About pairs the professional narrative with the approved portrait. Experience holds the verified timeline and credentials, and Expertise & Skills presents capabilities before its platform library. The existing `resume.html` and `services.html` URLs serve Experience and Expertise & Skills.
 
 Platform tiles use the website owner’s confirmed inventory and previously documented tools. Platform marks use the owner-supplied PNGs and SVG alongside rasterized assets from [Simple Icons](https://github.com/simple-icons/simple-icons/tree/32e030086fdc605196391aab28519b14dc4295b4) and [Devicon](assets/images/platforms/LICENSE-Devicon.txt). The tile labels are HTML text. Project marks and the workspace photograph were optimized from existing repository assets.
 
@@ -22,7 +22,7 @@ Home and Expertise & Skills share the Codex app icon, GitHub Invertocat, and a c
 | --- | --- |
 | At least five complete HTML/CSS pages | Nine standalone pages, including the seven primary pages and two complete case studies. |
 | Clear headings, paragraphs, and readable typography | Each page has one main heading, a logical heading hierarchy, and a shared typography scale with Manrope and DM Serif Display. |
-| Appropriate images and balanced image and text layouts | Home and About use the approved full-frame portrait with responsive WebP sources, a JPEG fallback, reserved dimensions, and descriptive alternative text. The case studies use text cards and HTML/CSS workflow diagrams. |
+| Appropriate images and balanced image and text layouts | Home uses the network SVG. About uses the approved full-frame portrait with responsive WebP sources, a JPEG fallback, reserved dimensions, and descriptive alternative text. The case studies label their HTML/CSS workflows as conceptual illustrations. |
 | Functional navigation and visual effects | The shared navigation works with a keyboard at desktop and mobile widths. The menu closes when focus leaves the header, and focus transfers on viewport changes. Hover and scroll effects respect reduced motion. |
 | Working contact form | The owner confirmed a real delivery to their inbox through Formspree. The audit exercised the existing HTTPS POST, native fallback, validation, focus, duplicate prevention, and response handling using intercepted requests. |
 | Contact information and contact form | Contact provides public email, phone, location, social links, and the labeled form. |

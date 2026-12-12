@@ -68,6 +68,21 @@ if (nav && menu && siteHeader) {
 }
 
 const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+const hero = document.querySelector(".hero");
+
+if (hero) {
+  const responsiveMotion = window.matchMedia("(width > 54rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)");
+
+  hero.addEventListener("pointermove", (event) => {
+    if (!responsiveMotion.matches || event.pointerType !== "mouse") return;
+
+    const bounds = hero.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
+    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+    hero.style.setProperty("--hero-x", `${x * 12}px`);
+    hero.style.setProperty("--hero-y", `${y * 10}px`);
+  }, { passive: true });
+}
 
 if (motion.matches && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver((entries) => {
